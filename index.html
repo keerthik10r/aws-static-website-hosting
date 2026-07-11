@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keerthik M | Cloud Computing Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <nav>
+      <div class="logo">KM</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#project">Project</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero-content">
+      <h1>Hi, I'm Keerthik M</h1>
+      <p>Engineering Student | Cloud Computing Enthusiast</p>
+    </div>
+  </header>
+
+  <section id="about" class="section">
+    <h2>About This Project</h2>
+    <p>
+      This website is deployed using <strong>AWS S3 Static Website Hosting</strong>.
+      Amazon S3 (Simple Storage Service) can serve static HTML, CSS, and JavaScript files
+      directly to visitors over the internet without needing a traditional web server.
+    </p>
+  </section>
+
+  <section id="skills" class="section alt">
+    <h2>Technologies Used</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>HTML5 &amp; CSS3</h3>
+        <p>Structure and styling of the website.</p>
+      </div>
+      <div class="card">
+        <h3>AWS S3</h3>
+        <p>Object storage service used to host the static website.</p>
+      </div>
+      <div class="card">
+        <h3>S3 Bucket Policy</h3>
+        <p>JSON-based permissions to allow public read access.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="project" class="section">
+    <h2>How This Was Deployed</h2>
+    <ol>
+      <li>Created an S3 bucket with a globally unique name.</li>
+      <li>Enabled "Static website hosting" in bucket properties.</li>
+      <li>Uploaded <code>index.html</code>, <code>style.css</code>, and this project's files.</li>
+      <li>Attached a bucket policy allowing public <code>GetObject</code> access.</li>
+      <li>Accessed the site via the S3 static website endpoint URL.</li>
+    </ol>
+  </section>
+
+  <footer id="contact" class="footer">
+    <p>Cloud Computing Internship Project &mdash; AWS Static Website Hosting</p>
+  </footer>
+
+</body>
+</html>
