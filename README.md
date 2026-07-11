@@ -1,7 +1,7 @@
 # AWS Static Website Hosting
 
 ## Intern ID
-`<PASTE YOUR CODTECH INTERN ID HERE>`
+`CITS6799`
 
 ## Project Overview
 This project demonstrates hosting a static website (HTML + CSS) using **Amazon S3 (Simple Storage Service)**. S3's static website hosting feature allows S3 buckets to serve web content directly over HTTP without needing a traditional web server (like Apache or Nginx).
